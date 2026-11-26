@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Francisco — Os Meus Jogos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho e navegação -->
+  <header class="header">
+    <div class="container header-content">
+      <a href="#" class="logo">🎮 Francisco</a>
+      <nav class="nav">
+        <a href="#jogos">Jogos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="https://github.com/flpro123" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Secção de apresentação -->
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Em aprendizagem 🚀</span>
+        <h1>Olá! Bem-vindo ao meu espaço de jogos.</h1>
+        <p class="hero-text">
+          Estou a aprender programação e criei este site para partilhar os jogos
+          e experiências que vou construindo pelo caminho.
+        </p>
+        <a href="#jogos" class="btn">Explorar Jogos</a>
+      </div>
+    </section>
+
+    <!-- Secção de jogos -->
+    <section id="jogos" class="section">
+      <div class="container">
+        <h2>Os Meus Jogos</h2>
+        <p class="section-subtitle">
+          Aqui vão aparecer os projetos que eu for criando.
+        </p>
+
+        <div class="games-grid">
+          <!--
+            Para adicionar um novo jogo:
+            1. Cria uma pasta em jogos/nome-do-jogo/ com o teu index.html
+            2. Duplica um destes cartões (<article class="game-card">)
+            3. Atualiza o título, a descrição e o link do botão "Jogar"
+          -->
+          <article class="game-card">
+            <div class="game-thumb">🕹️</div>
+            <div class="game-info">
+              <span class="tag">Em breve</span>
+              <h3>Primeiro Jogo</h3>
+              <p>O meu primeiro projeto de jogo está a caminho. Volta em breve para experimentar!</p>
+              <span class="btn-secondary disabled">Em desenvolvimento</span>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <div class="game-thumb">👾</div>
+            <div class="game-info">
+              <span class="tag">Ideia</span>
+              <h3>Segundo Jogo</h3>
+              <p>Espaço reservado para uma futura aventura em HTML, CSS e JavaScript.</p>
+              <span class="btn-secondary disabled">Em breve</span>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <div class="game-thumb">🧩</div>
+            <div class="game-info">
+              <span class="tag">Ideia</span>
+              <h3>Terceiro Jogo</h3>
+              <p>Mais um desafio de programação para aprender novas mecânicas e lógica.</p>
+              <span class="btn-secondary disabled">Em breve</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secção sobre -->
+    <section id="sobre" class="section section-alt">
+      <div class="container about-content">
+        <h2>Sobre Este Projeto</h2>
+        <p>
+          Este site serve como o meu portfólio pessoal no GitHub Pages.
+          O objetivo é documentar a minha evolução na programação através de
+          pequenos jogos — desde experiências simples até projetos mais completos.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container">
+      <p>Feito com HTML e CSS · Alojado no GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+</html>
